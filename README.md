@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For current examples, see the [Dapr Agents quickstarts](https://github.com/dapr/dapr-agents/tree/main/quickstarts) and the [Dapr Agents docs](https://docs.dapr.io/developing-applications/dapr-agents/).
+
 # Building Effective Dapr Agents
 
 These examples showcase how to implement Anthropic's research paper [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) using the [Dapr Agents framework](https://dapr.github.io/dapr-agents/). For more details, see this complementary [blog post](https://www.diagrid.io/blog/building-effective-dapr-agents).
